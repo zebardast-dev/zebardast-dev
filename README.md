@@ -28,4 +28,4 @@ A WordPress theme toolkit with Blade templates and a structured application laye
 
 **Stack:** `PHP` · `WordPress` · `WooCommerce` · `Laravel` · `MySQL` · `JavaScript`
 
-**Find me:** [Instagram](https://www.instagram.com/zebardast.dev/) · [Telegram](https://t.me/zebardast_dev) · [Email](mailto:zebardast.dev@gmail.com)
+**Find me:** [Instagram](https://www.instagram.com/zebardast.dev/) · [Telegram](https://t.me/zebardast_official) · [Email](mailto:zebardast.dev@gmail.com)
