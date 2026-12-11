@@ -1,41 +1,31 @@
-# Hi, I'm Mostafa Zebardast 👋, 
-I'm a Back-End Developer (PHP - Wordpress), Interested in learning new technologies and challenges in the field of programming
-:)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-cover-static.png">
+  <img src="assets/profile-cover.gif" alt="Mostafa Zebardast, PHP and WordPress developer">
+</picture>
 
-## Connect with me
-[![image](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/zebardast.dev/)
-[![image](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/zebardast_dev)
-[![image](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zebardast.dev@gmail.com)
+# Hi, I’m Mostafa Zebardast
 
-## Technology Stack
-<div style="display: inline_block"><br>
-  <code><img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"></code>
-  <code><img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"></code>
-  <code><img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg"></code>
-  <code><img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg"></code>
-  <code><img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"></code>
-  <code><img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jquery/jquery-original.svg"></code>
-  <code><img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg"></code>
-  <code><img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-plain.svg"></code>
-  <code><img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"></code>
-  <code><img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-plain.svg"></code>
-</div>
+I build WordPress and WooCommerce software with a focus on performance, clean architecture, and tools that make theme development easier.
 
-[![--------------------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png)](#table-of-contents)
+## Building HelixPress
 
-<!-- <p align="justify"> 
-    <img
-      height="150"
-      src="https://github-readme-stats.vercel.app/api?username=zebardast-dev&count_private=true&show_icons=true&custom_title=Github%20Status&show=issues&theme=radical"
-    />
-    <img
-      height="150"
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=zebardast-dev&count_private=true&layout=compact&theme=radical" />
-</p> -->
+A WordPress theme toolkit with Blade templates and a structured application layer, built around WordPress’s existing APIs.
 
+| Project | What it does |
+| --- | --- |
+| [**Helix Framework**](https://github.com/zebardast-dev/helix-framework) | Blade views and components, query helpers, integrations, and developer tools. |
+| [**Helix Starter**](https://github.com/zebardast-dev/helix-starter) | An installable WordPress starter theme built around the framework. |
 
-![](https://visitor-badge.laobi.icu/badge?page_id=zebardast-dev)
+## Open source in numbers
 
-[![Github](https://img.shields.io/github/followers/zebardast-dev?label=Follow&style=social)](https://github.com/zebardast-dev)
+![Public GitHub activity snapshot](assets/github-stats.svg)
 
+<!-- stats:start -->
+**5 public repositories** · **7 stars received** · **5 HelixPress stars**
+<!-- stats:end -->
 
+[Public repositories and stats source](https://github.com/zebardast-dev?tab=repositories)
+
+**Stack:** `PHP` · `WordPress` · `WooCommerce` · `Laravel` · `MySQL` · `JavaScript`
+
+**Find me:** [Instagram](https://www.instagram.com/zebardast.dev/) · [Telegram](https://t.me/zebardast_dev) · [Email](mailto:zebardast.dev@gmail.com)
