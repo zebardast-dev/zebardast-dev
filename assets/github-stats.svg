@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="252" viewBox="0 0 1080 252" role="img" aria-labelledby="title desc">
+<title id="title">Public GitHub activity</title><desc id="desc">5 public repositories, 7 stars received, and 5 stars across Helix Framework and Helix Starter.</desc>
+<defs><radialGradient id="panel" cx="100%" cy="5%" r="90%"><stop offset="0" stop-color="#112947"/><stop offset="1" stop-color="#0a1428"/></radialGradient></defs>
+<rect x="0.5" y="0.5" width="1079" height="251" rx="21" fill="#0a1122" stroke="#284765"/>
+<text x="30" y="40" fill="#eaf4ff" font-family="system-ui, sans-serif" font-size="23" font-weight="700">Public open-source snapshot</text>
+<text x="1050" y="39" text-anchor="end" fill="#96b4d0" font-family="monospace" font-size="13">GITHUB REST / 2026-12-11</text>
+<g transform="translate(30 62)">
+<rect width="330" height="155" rx="12" fill="url(#panel)" stroke="#294663"/>
+<rect x="20" y="20" width="23" height="2" rx="1" fill="#62d3fb"/>
+<text x="20" y="48" fill="#abd5f2" font-family="monospace" font-size="15" font-weight="700">PUBLIC REPOSITORIES</text>
+<text x="21" y="105" fill="#f2f8ff" font-family="system-ui, sans-serif" font-size="46" font-weight="750">5</text>
+<text x="20" y="133" fill="#abbed5" font-family="system-ui, sans-serif" font-size="14">Public repos owned by @zebardast-dev</text>
+</g>
+<g transform="translate(375 62)">
+<rect width="330" height="155" rx="12" fill="url(#panel)" stroke="#294663"/>
+<rect x="20" y="20" width="23" height="2" rx="1" fill="#62d3fb"/>
+<text x="20" y="48" fill="#abd5f2" font-family="monospace" font-size="15" font-weight="700">STARS RECEIVED</text>
+<text x="21" y="105" fill="#f2f8ff" font-family="system-ui, sans-serif" font-size="46" font-weight="750">7</text>
+<text x="20" y="133" fill="#abbed5" font-family="system-ui, sans-serif" font-size="14">Across public repositories</text>
+</g>
+<g transform="translate(720 62)">
+<rect width="330" height="155" rx="12" fill="url(#panel)" stroke="#294663"/>
+<rect x="20" y="20" width="23" height="2" rx="1" fill="#62d3fb"/>
+<text x="20" y="48" fill="#abd5f2" font-family="monospace" font-size="15" font-weight="700">HELIXPRESS STARS</text>
+<text x="21" y="105" fill="#f2f8ff" font-family="system-ui, sans-serif" font-size="46" font-weight="750">5</text>
+<text x="20" y="133" fill="#abbed5" font-family="system-ui, sans-serif" font-size="14">Framework + Starter</text>
+</g>
+</svg>
